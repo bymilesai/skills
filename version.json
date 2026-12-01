@@ -4,27 +4,27 @@
   "schemaVersion": 1,
   "channel": "stable",
   "source": "https://github.com/bymilesai/skills/releases/download/skill-v2026.12.01.1/miles-skill-2026.12.01.1.tar.gz",
-  "sourceSha256": null,
+  "sourceSha256": "65afa1a52fa93864ff7ebe8abd217dee2eeaf7473c377bf64e4b7deae71ed615",
   "cliBinaries": {
     "darwin-arm64": {
       "url": "https://github.com/bymilesai/skills/releases/download/skill-v2026.12.01.1/miles-cli-2026.12.01.1-darwin-arm64",
-      "sha256": null
+      "sha256": "96702e0307eadb649d50516cb947ae0b26d8fb5d0686da2b0186ab6c168c6788"
     },
     "darwin-x64": {
       "url": "https://github.com/bymilesai/skills/releases/download/skill-v2026.12.01.1/miles-cli-2026.12.01.1-darwin-x64",
-      "sha256": null
+      "sha256": "852bd403836bd4703e0b1395cf2b24302a20c9d3d52ccffd3107bbef847037e9"
     },
     "linux-arm64": {
       "url": "https://github.com/bymilesai/skills/releases/download/skill-v2026.12.01.1/miles-cli-2026.12.01.1-linux-arm64",
-      "sha256": null
+      "sha256": "63a53887dcaea79e2d9b0b667070aa54f2bc9e180a619ee9077a11869d1a2bb9"
     },
     "linux-x64": {
       "url": "https://github.com/bymilesai/skills/releases/download/skill-v2026.12.01.1/miles-cli-2026.12.01.1-linux-x64",
-      "sha256": null
+      "sha256": "20e2c76e655e6f19f2b07ad22bc2bc68e71e795c59c3e039888df33145d2c4ff"
     },
     "windows-x64": {
       "url": "https://github.com/bymilesai/skills/releases/download/skill-v2026.12.01.1/miles-cli-2026.12.01.1-windows-x64.exe",
-      "sha256": null
+      "sha256": "99716eac5aa0166abf6e7f1c8e1cbf0099a4d0c9e63be748628366c44044d9a7"
     }
   },
   "payloadManifest": "https://github.com/bymilesai/skills/releases/download/skill-v2026.12.01.1/payload-manifest-2026.12.01.1.json",
